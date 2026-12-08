@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="_01_01_EinführungPapier/_01_01_AufgabePapier.csproj" />
+  <Project Path="_01_02_Aufgabe_TV/_01_02_Aufgabe_TV.csproj" Id="86687dc6-7c0c-4d95-bfc6-379e5e3ceca8" />
+  <Project Path="_01_03_AufgabeMensch/_01_03_AufgabeMensch.csproj" Id="1d788dfa-e494-445d-b11e-fe3ebff5e4f8" />
+  <Project Path="_01_04_UhrAufgabe/_01_04_UhrAufgabe.csproj" Id="4e4b3257-dc14-4679-ae52-b7c0fb62603c" />
+</Solution>
